@@ -1,0 +1,48 @@
+
+body{
+  background-color: black;
+}
+.rgs-form{
+  margin: 22%;
+  background-color: #222831;
+  padding: 2%;
+  border-radius: 5px;
+}
+.login-logout{
+  margin-right: 5vw;
+}
+.footer-a{
+  margin-bottom: 1px;
+  
+}
+.main-c{
+  margin: 3%;
+  border-radius: 5px;
+}
+.containerNote{
+  margin: 2%;
+  gap: 2px;
+}
+body {
+  background-color: #000; /* black page */
+  color: white;
+}
+
+.note-box {
+  background-color: #1c1c1c; /* dark box */
+  border: 1px solid #333;
+}
+
+.note-content {
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+header, footer {
+  background-color: #121212; /* dark header/footer */
+  color: white;
+}
+.hLink{
+  text-decoration: none;
+  color: white;
+}
